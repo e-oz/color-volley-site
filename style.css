@@ -1,0 +1,76 @@
+:root {
+  --night: #120a2a;
+  --dusk: #2a0f4a;
+  --pink: #ff3fa4;
+  --cyan: #2de2f5;
+  --sun: #ffb347;
+  --text: #1d1730;
+  --muted: #5d5574;
+  --card: #ffffff;
+  --page: #f3eefb;
+  --link: #b0157a;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #ece6fa;
+    --muted: #a99fc4;
+    --card: #1f1538;
+    --page: #0d0720;
+    --link: var(--cyan);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+header {
+  background:
+    linear-gradient(transparent 62%, rgba(45, 226, 245, 0.18) 62%, transparent 64%),
+    linear-gradient(var(--night), var(--dusk) 55%, #6b1a5e 82%, var(--sun));
+  border-bottom: 3px solid var(--pink);
+  box-shadow: 0 0 18px rgba(255, 63, 164, 0.55);
+  color: #fff;
+  padding: 40px 16px 32px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 0 6px var(--pink), 0 0 18px var(--pink);
+}
+header p { margin: 8px 0 0; font-size: 1.05rem; color: #d9f9ff; text-shadow: 0 0 8px var(--cyan); }
+nav { margin-top: 16px; }
+nav a { color: #fff; font-weight: 600; margin: 0 10px; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+section {
+  background: var(--card);
+  border-radius: 14px;
+  border-top: 3px solid var(--cyan);
+  padding: 20px 24px;
+  margin: 0 0 18px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+h2 { margin: 0 0 8px; font-size: 1.3rem; }
+h3 { margin: 18px 0 4px; font-size: 1.05rem; }
+p, ol, ul { margin: 8px 0; }
+li { margin: 4px 0; }
+a { color: var(--link); }
+.button {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--pink);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 0 12px rgba(255, 63, 164, 0.6);
+}
+.muted { color: var(--muted); font-size: 0.92rem; }
+footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 0 16px 32px; }
