@@ -1,0 +1,532 @@
+{
+ "levels": 1000,
+ "colours": [
+  {
+   "id": "pink",
+   "name": {
+    "en": "Pink",
+    "ca": "Rosa",
+    "de": "Pink",
+    "es": "Rosa",
+    "fr": "Rose",
+    "it": "Rosa",
+    "ja": "ピンク",
+    "ko": "분홍",
+    "pt-BR": "Rosa",
+    "pt-PT": "Rosa",
+    "zh-Hant": "粉紅"
+   }
+  },
+  {
+   "id": "cyan",
+   "name": {
+    "en": "Cyan",
+    "ca": "Cian",
+    "de": "Cyan",
+    "es": "Cian",
+    "fr": "Cyan",
+    "it": "Ciano",
+    "ja": "シアン",
+    "ko": "하늘색",
+    "pt-BR": "Ciano",
+    "pt-PT": "Ciano",
+    "zh-Hant": "青"
+   }
+  },
+  {
+   "id": "yellow",
+   "name": {
+    "en": "Yellow",
+    "ca": "Groc",
+    "de": "Gelb",
+    "es": "Amarillo",
+    "fr": "Jaune",
+    "it": "Giallo",
+    "ja": "黄",
+    "ko": "노랑",
+    "pt-BR": "Amarelo",
+    "pt-PT": "Amarelo",
+    "zh-Hant": "黃"
+   }
+  },
+  {
+   "id": "violet",
+   "name": {
+    "en": "Violet",
+    "ca": "Violeta",
+    "de": "Violett",
+    "es": "Violeta",
+    "fr": "Violet",
+    "it": "Viola",
+    "ja": "紫",
+    "ko": "보라",
+    "pt-BR": "Violeta",
+    "pt-PT": "Violeta",
+    "zh-Hant": "紫"
+   }
+  },
+  {
+   "id": "orange",
+   "name": {
+    "en": "Orange",
+    "ca": "Taronja",
+    "de": "Orange",
+    "es": "Naranja",
+    "fr": "Orange",
+    "it": "Arancione",
+    "ja": "オレンジ",
+    "ko": "주황",
+    "pt-BR": "Laranja",
+    "pt-PT": "Laranja",
+    "zh-Hant": "橙"
+   }
+  },
+  {
+   "id": "lime",
+   "name": {
+    "en": "Lime",
+    "ca": "Llima",
+    "de": "Limettengrün",
+    "es": "Lima",
+    "fr": "Vert citron",
+    "it": "Lime",
+    "ja": "ライム",
+    "ko": "라임",
+    "pt-BR": "Lima",
+    "pt-PT": "Lima",
+    "zh-Hant": "萊姆綠"
+   }
+  },
+  {
+   "id": "blue",
+   "name": {
+    "en": "Blue",
+    "ca": "Blau",
+    "de": "Blau",
+    "es": "Azul",
+    "fr": "Bleu",
+    "it": "Blu",
+    "ja": "青",
+    "ko": "파랑",
+    "pt-BR": "Azul",
+    "pt-PT": "Azul",
+    "zh-Hant": "藍"
+   }
+  },
+  {
+   "id": "red",
+   "name": {
+    "en": "Red",
+    "ca": "Vermell",
+    "de": "Rot",
+    "es": "Rojo",
+    "fr": "Rouge",
+    "it": "Rosso",
+    "ja": "赤",
+    "ko": "빨강",
+    "pt-BR": "Vermelho",
+    "pt-PT": "Vermelho",
+    "zh-Hant": "紅"
+   }
+  },
+  {
+   "id": "white",
+   "name": {
+    "en": "White",
+    "ca": "Blanc",
+    "de": "Weiß",
+    "es": "Blanco",
+    "fr": "Blanc",
+    "it": "Bianco",
+    "ja": "白",
+    "ko": "하양",
+    "pt-BR": "Branco",
+    "pt-PT": "Branco",
+    "zh-Hant": "白"
+   }
+  },
+  {
+   "id": "teal",
+   "name": {
+    "en": "Teal",
+    "ca": "Verd blavós",
+    "de": "Petrol",
+    "es": "Verde azulado",
+    "fr": "Bleu canard",
+    "it": "Verde acqua",
+    "ja": "ティール",
+    "ko": "청록",
+    "pt-BR": "Verde-azulado",
+    "pt-PT": "Verde-azulado",
+    "zh-Hant": "藍綠"
+   }
+  }
+ ],
+ "samples": [
+  {
+   "level": 1,
+   "width": 12,
+   "height": 10
+  },
+  {
+   "level": 2,
+   "width": 12,
+   "height": 11
+  },
+  {
+   "level": 19,
+   "width": 16,
+   "height": 16
+  },
+  {
+   "level": 100,
+   "width": 21,
+   "height": 21
+  },
+  {
+   "level": 500,
+   "width": 33,
+   "height": 33
+  },
+  {
+   "level": 1000,
+   "width": 34,
+   "height": 34
+  }
+ ],
+ "pass": [
+  {
+   "points": 5,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 200
+   }
+  },
+  {
+   "points": 10,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "extraSlot",
+    "amount": 1
+   }
+  },
+  {
+   "points": 15,
+   "free": {
+    "kind": "grab",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 300
+   }
+  },
+  {
+   "points": 20,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "lives",
+    "minutes": 60
+   }
+  },
+  {
+   "points": 25,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "grab",
+    "amount": 1
+   }
+  },
+  {
+   "points": 30,
+   "free": {
+    "kind": "lives",
+    "minutes": 30
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 300
+   }
+  },
+  {
+   "points": 35,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "merge",
+    "amount": 1
+   }
+  },
+  {
+   "points": 40,
+   "free": {
+    "kind": "merge",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 400
+   }
+  },
+  {
+   "points": 45,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "extraSlot",
+    "amount": 2
+   }
+  },
+  {
+   "points": 50,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "lives",
+    "minutes": 120
+   }
+  },
+  {
+   "points": 55,
+   "free": {
+    "kind": "grab",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 400
+   }
+  },
+  {
+   "points": 60,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "grab",
+    "amount": 2
+   }
+  },
+  {
+   "points": 65,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "extraSlot",
+    "amount": 2
+   }
+  },
+  {
+   "points": 70,
+   "free": {
+    "kind": "lives",
+    "minutes": 30
+   },
+   "premium": {
+    "kind": "merge",
+    "amount": 2
+   }
+  },
+  {
+   "points": 75,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "lives",
+    "minutes": 180
+   }
+  },
+  {
+   "points": 80,
+   "free": {
+    "kind": "merge",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "lives",
+    "minutes": 120
+   }
+  },
+  {
+   "points": 85,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "grab",
+    "amount": 2
+   }
+  },
+  {
+   "points": 90,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "extraSlot",
+    "amount": 2
+   }
+  },
+  {
+   "points": 95,
+   "free": {
+    "kind": "grab",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "merge",
+    "amount": 2
+   }
+  },
+  {
+   "points": 100,
+   "free": {
+    "kind": "extraSlot",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "grab",
+    "amount": 2
+   }
+  },
+  {
+   "points": 105,
+   "free": {
+    "kind": "coins",
+    "amount": 50
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 800
+   }
+  },
+  {
+   "points": 110,
+   "free": {
+    "kind": "merge",
+    "amount": 1
+   },
+   "premium": {
+    "kind": "merge",
+    "amount": 2
+   }
+  },
+  {
+   "points": 115,
+   "free": {
+    "kind": "coins",
+    "amount": 250
+   },
+   "premium": {
+    "kind": "coins",
+    "amount": 5200
+   }
+  }
+ ],
+ "words": {
+  "extraSlot": {
+   "en": "Extra Slot",
+   "ca": "Plaça extra",
+   "de": "Extraplatz",
+   "es": "Plaza extra",
+   "fr": "Place extra",
+   "it": "Posto extra",
+   "ja": "追加マス",
+   "ko": "추가 칸",
+   "pt-BR": "Vaga extra",
+   "pt-PT": "Lugar extra",
+   "zh-Hant": "多一格"
+  },
+  "grab": {
+   "en": "Grab",
+   "ca": "Ganxo",
+   "de": "Greifer",
+   "es": "Gancho",
+   "fr": "Grappin",
+   "it": "Uncino",
+   "ja": "引き寄せ",
+   "ko": "당기기",
+   "pt-BR": "Gancho",
+   "pt-PT": "Gancho",
+   "zh-Hant": "抓取"
+  },
+  "merge": {
+   "en": "Merge",
+   "ca": "Fusió",
+   "de": "Fusion",
+   "es": "Fusión",
+   "fr": "Fusion",
+   "it": "Fusione",
+   "ja": "合体",
+   "ko": "합치기",
+   "pt-BR": "Fusão",
+   "pt-PT": "Fusão",
+   "zh-Hant": "合併"
+  },
+  "coins": {
+   "en": "Coins",
+   "ca": "Monedes",
+   "de": "Münzen",
+   "es": "Monedas",
+   "fr": "Pièces",
+   "it": "Monete",
+   "ja": "コイン",
+   "ko": "코인",
+   "pt-BR": "Moedas",
+   "pt-PT": "Moedas",
+   "zh-Hant": "金幣"
+  },
+  "free": {
+   "en": "Free",
+   "ca": "Gratis",
+   "de": "Gratis",
+   "es": "Gratis",
+   "fr": "Gratuit",
+   "it": "Gratis",
+   "ja": "無料",
+   "ko": "무료",
+   "pt-BR": "Grátis",
+   "pt-PT": "Grátis",
+   "zh-Hant": "免費"
+  },
+  "premium": {
+   "en": "Premium",
+   "ca": "Prèmium",
+   "de": "Premium",
+   "es": "Prémium",
+   "fr": "Premium",
+   "it": "Premium",
+   "ja": "プレミアム",
+   "ko": "프리미엄",
+   "pt-BR": "Premium",
+   "pt-PT": "Premium",
+   "zh-Hant": "進階"
+  }
+ }
+}

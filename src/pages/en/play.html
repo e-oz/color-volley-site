@@ -1,0 +1,71 @@
+<p class="lead">Every level is a pixel picture made of colored blocks. Shooters ride a belt around it and fire at the blocks of their own color. Clear the whole picture to win.</p>
+<section>
+<h2 id="screen">The level screen</h2>
+[[board]]
+<ol class="callouts">
+<li><strong>The picture</strong>: a grid of blocks, each one color. Every level has its own picture.</li>
+<li><strong>The loading corner</strong>: the belt's bottom-left corner, where every shooter you send gets on.</li>
+<li><strong>The belt</strong>: a loop around the picture. It runs along the bottom from left to right, up the right side, along the top and down the left side.</li>
+<li><strong>The bench</strong>: slots that hold shooters that came back with shots left.</li>
+<li><strong>The lanes</strong>: the shooters waiting to be sent. Only the front shooter of each lane can be sent.</li>
+</ol>
+<p>The front shooter of each lane shows its color and its number of shots; the shooters behind it show their color, dimmed. At the top of the screen are the pause button, the level number (with HARD or SUPER HARD under it on those levels) and your coins and lives. Under the bench is the booster bar.</p>
+</section>
+<section>
+<h2 id="sending">Sending shooters</h2>
+<p>Tap the front shooter of a lane, or a shooter on the bench, to send it. It goes to the loading corner and gets on the belt when the way is clear: a new shooter boards only when no shooter on the belt is close to the corner, ahead of it or coming round behind. Quick taps are never lost; shooters wait their turn and board in the order you tapped them.</p>
+<p>The belt carries a limited number of shooters at once, counting those waiting at the corner. A tap that would go over that number is refused: the shooter shakes and a refusal sound plays. So does a tap on an empty lane or bench slot.</p>
+</section>
+<section>
+<h2 id="shooting">How shooters fire</h2>
+<p>As a shooter rides along a side of the picture, it looks straight into the row or column in front of it. If the first block it sees is its own color, it fires one shot and clears that block. If the first block is another color, that block hides everything behind it from this side.</p>
+<ul>
+<li>One shot per position on the belt, so a shooter clears at most one block in each row or column as it passes.</li>
+<li>The picture is peeled from the outside in, from all four sides.</li>
+<li>The belt's corners face nothing.</li>
+<li>When two shooters aim at the same last block from opposite ends, the one further along the belt takes it.</li>
+<li>A shooter that fires its last shot leaves the belt at once and frees its place.</li>
+</ul>
+</section>
+<section>
+<h2 id="bench">The bench and stacking</h2>
+<p>A shooter that rides all the way round to the loading corner with shots left steps off the belt onto the bench:</p>
+<ul>
+<li>If a shooter of the same color is already on the bench, the two <strong>stack</strong>: they become one shooter with all their shots, in one slot. You send a stack like any shooter.</li>
+<li>Otherwise it takes the leftmost free slot.</li>
+<li>If no slot is free and nothing of its color is there to stack on, the bench overflows and the level is lost.</li>
+</ul>
+<p>A warning sound plays when only one free slot is left.</p>
+<p class="note">The bench is the thing to watch: send a shooter when its color can be reached, or when there is room for it to come back.</p>
+</section>
+<section>
+<h2 id="hidden">Hidden shooters</h2>
+<p>From level 7, some shooters in the lanes are hidden: grey, with a question mark. A hidden shooter shows its color when it reaches the front of its lane, and stays shown from then on.</p>
+</section>
+<section>
+<h2 id="colours">The colors and their symbols</h2>
+<p>The game uses ten colors. Every color has its own symbol, so you can play without telling colors apart. The symbols are off at first; switch on <strong>COLOR SYMBOLS</strong> in Settings to show them on every block and on every shooter whose color is shown.</p>
+[[colours]]
+</section>
+<section>
+<h2 id="end">Winning and losing</h2>
+<ul>
+<li><strong>You win</strong> the moment the last block is cleared, whatever shooters are left. The win card shows the coins you earned, with <strong>NEXT</strong> and <strong>HOME</strong>.</li>
+<li><strong>You lose</strong> when a shooter comes back to a full bench with nothing of its color to stack on (<strong>Bench full</strong>).</li>
+<li>A level is also lost if blocks remain and no shooter is left anywhere (<strong>Out of shooters</strong>). This can't happen in the game's levels: each color has exactly one shot per block.</li>
+<li>Every level can be won without boosters.</li>
+<li>Nothing is random: the same taps at the same moments always give the same result.</li>
+</ul>
+<p>After a Bench full loss you can continue or give up: see <a href="boosters.html#continue">The continue</a>. What costs a life: see <a href="levels.html#lives">Lives</a>.</p>
+</section>
+<section>
+<h2 id="pause">Pausing and leaving</h2>
+<p>The belt stops whenever the start card, the pause panel or any other panel is open, while Grab or Merge waits for your tap, and while the game is in the background.</p>
+<p>The pause button at the top left opens the <strong>Paused</strong> panel, with switches for music and sound and three buttons:</p>
+<ul>
+<li><strong>RESUME</strong> goes on playing.</li>
+<li><strong>RESTART</strong> starts the level again. Once you have tapped anything in the attempt, restarting gives it up: it costs a life and ends your win streak, and the button says <strong>−1 LIFE</strong>. On an untouched board it is free.</li>
+<li><strong>HOME</strong> keeps the attempt exactly as it is, for free. PLAY picks it up later, paused under its start card.</li>
+</ul>
+<p>Leaving the game also keeps the attempt, even if the game is closed. If an update changes that level, the kept attempt is dropped without costing a life.</p>
+</section>

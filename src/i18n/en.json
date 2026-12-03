@@ -1,0 +1,33 @@
+{
+ "name": "English",
+ "html_lang": "en",
+ "folder": "",
+ "read_here": "Read this page in English",
+ "site_name": "Color Volley guide",
+ "skip": "Skip to content",
+ "language": "Language",
+ "menu": "Guide pages",
+ "on_this_page": "On this page",
+ "previous": "Previous",
+ "next": "Next",
+ "download": "Get Color Volley on the App Store",
+ "footer": "Color Volley is free to download, with optional in-app purchases. No ads, no tracking, no data collected.",
+ "contact": "Contact",
+ "thousands": ",",
+ "level_n": "Level {n}",
+ "points": "Points",
+ "coins_n": "{n} coins",
+ "booster_n": "{n} × {name}",
+ "lives_minutes": "{m} min of unlimited lives",
+ "pages": {
+  "index": {"nav": "Home", "title": "Color Volley guide", "description": "How Color Volley works: shooters, the belt, the bench, boosters, levels, lives, coins, the Volley Pass, the shop and settings."},
+  "play": {"nav": "How to play", "title": "How to play", "description": "Send shooters onto the belt, clear the pixel picture, keep the bench from overflowing."},
+  "boosters": {"nav": "Boosters & continue", "title": "Boosters and the continue", "description": "Extra Slot, Grab and Merge, the continue after a full bench, the Rescue Offer and giving up."},
+  "levels": {"nav": "Levels & lives", "title": "Levels and lives", "description": "The road of levels, Hard and Super Hard levels, playing levels again, lives and the win streak."},
+  "pass": {"nav": "Volley Pass", "title": "The Volley Pass", "description": "Monthly seasons, pass points, the free and premium tracks and every step's reward."},
+  "shop": {"nav": "Coins & shop", "title": "Coins, the shop and saving", "description": "Coins, every product in the shop, purchases, Restore from iCloud, saving and friend invites."},
+  "help": {"nav": "Settings & help", "title": "Settings and help", "description": "Settings, color symbols, sound, accessibility, devices, common questions and contact."},
+  "privacy": {"nav": "Privacy", "title": "Privacy Policy", "description": "Color Volley collects no personal data: no accounts, ads, analytics or tracking."},
+  "invite": {"nav": "Invite", "title": "A friend invited you", "description": "Open your friend's invite in Color Volley and get coins."}
+ }
+}
