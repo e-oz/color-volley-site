@@ -1,0 +1,33 @@
+{
+ "name": "Català",
+ "html_lang": "ca",
+ "folder": "ca",
+ "read_here": "Llegeix aquesta pàgina en català",
+ "site_name": "Guia de Color Volley",
+ "skip": "Salta al contingut",
+ "language": "Idioma",
+ "menu": "Pàgines de la guia",
+ "on_this_page": "En aquesta pàgina",
+ "previous": "Anterior",
+ "next": "Següent",
+ "download": "Descarrega Color Volley a l'App Store",
+ "footer": "Color Volley es descarrega gratis, amb compres opcionals dins l'app. Sense anuncis, sense seguiment i sense recollida de dades.",
+ "contact": "Contacte",
+ "thousands": ".",
+ "level_n": "Nivell {n}",
+ "points": "Punts",
+ "coins_n": "{n} monedes",
+ "booster_n": "{n} × {name}",
+ "lives_minutes": "{m} min de vides il·limitades",
+ "pages": {
+  "index": {"nav": "Inici", "title": "Guia de Color Volley", "description": "Com funciona Color Volley: tiradors, la cinta, el banc, els potenciadors, els nivells, les vides, les monedes, el Passi Volley, la botiga i la configuració."},
+  "play": {"nav": "Com es juga", "title": "Com es juga", "description": "Envia tiradors a la cinta, buida la imatge de píxels i no deixis que el banc es desbordi."},
+  "boosters": {"nav": "Potenciadors", "title": "Potenciadors i continuar", "description": "Plaça extra, Ganxo i Fusió, com continuar quan s'omple el banc, l'Oferta de rescat i abandonar."},
+  "levels": {"nav": "Nivells i vides", "title": "Nivells i vides", "description": "El camí de nivells, els nivells Difícil i Superdifícil, tornar a jugar nivells, les vides i la ratxa de victòries."},
+  "pass": {"nav": "Passi Volley", "title": "El Passi Volley", "description": "Temporades mensuals, punts del passi, les línies gratis i prèmium i la recompensa de cada etapa."},
+  "shop": {"nav": "Monedes i botiga", "title": "Monedes, botiga i progrés desat", "description": "Les monedes, cada producte de la botiga, les compres, Restaura des de l'iCloud, el desat i les invitacions a amics."},
+  "help": {"nav": "Configuració i ajuda", "title": "Configuració i ajuda", "description": "Configuració, símbols de color, so, accessibilitat, dispositius, preguntes freqüents i contacte."},
+  "privacy": {"nav": "Privadesa", "title": "Política de privadesa", "description": "Color Volley no recull dades personals: sense comptes, anuncis, analítiques ni seguiment."},
+  "invite": {"nav": "Invitació", "title": "Un amic t'ha convidat", "description": "Obre la invitació del teu amic a Color Volley i rep monedes."}
+ }
+}

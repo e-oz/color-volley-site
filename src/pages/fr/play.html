@@ -1,0 +1,71 @@
+<p class="lead">Chaque niveau est une image en pixels faite de blocs de couleur. Des tireurs font le tour de l'image sur un tapis et tirent sur les blocs de leur couleur. Videz toute l'image pour gagner.</p>
+<section>
+<h2 id="screen">L'écran de jeu</h2>
+[[board]]
+<ol class="callouts">
+<li><strong>L'image</strong> : une grille de blocs, chacun d'une seule couleur. Chaque niveau a sa propre image.</li>
+<li><strong>Le coin d'embarquement</strong> : le coin inférieur gauche du tapis, où monte chaque tireur que vous envoyez.</li>
+<li><strong>Le tapis</strong> : une boucle autour de l'image. Il longe le bas de gauche à droite, monte le long du côté droit, suit le haut et redescend par le côté gauche.</li>
+<li><strong>Le banc</strong> : des places qui accueillent les tireurs revenus avec des tirs restants.</li>
+<li><strong>Les files</strong> : les tireurs qui attendent d'être envoyés. Seul le tireur en tête de chaque file peut partir.</li>
+</ol>
+<p>Le tireur en tête de chaque file montre sa couleur et son nombre de tirs ; ceux qui le suivent montrent leur couleur, en plus sombre. En haut de l'écran se trouvent le bouton pause, le numéro du niveau (avec DIFFICILE ou SUPER DIFFICILE en dessous sur ces niveaux) ainsi que vos pièces et vos vies. Sous le banc se trouve la barre des bonus.</p>
+</section>
+<section>
+<h2 id="sending">Envoyer des tireurs</h2>
+<p>Touchez le tireur en tête d'une file, ou un tireur sur le banc, pour l'envoyer. Il se rend au coin d'embarquement et monte sur le tapis quand la voie est libre : un nouveau tireur ne monte que si aucun tireur du tapis n'est près du coin, devant lui ou en train d'arriver par derrière. Les touchers rapides ne se perdent jamais : les tireurs attendent leur tour et montent dans l'ordre où vous les avez touchés.</p>
+<p>Le tapis transporte un nombre limité de tireurs à la fois, en comptant ceux qui attendent au coin. Un toucher qui dépasserait ce nombre est refusé : le tireur tremble et un son de refus retentit. C'est aussi le cas pour un toucher sur une file ou une place du banc vide.</p>
+</section>
+<section>
+<h2 id="shooting">Comment les tireurs tirent</h2>
+<p>Quand un tireur longe un côté de l'image, il regarde droit dans la ligne ou la colonne en face de lui. Si le premier bloc qu'il voit est de sa couleur, il tire une fois et détruit ce bloc. Si le premier bloc est d'une autre couleur, ce bloc cache tout ce qu'il y a derrière lui de ce côté.</p>
+<ul>
+<li>Un tir par position sur le tapis : un tireur détruit au plus un bloc dans chaque ligne ou colonne qu'il longe.</li>
+<li>L'image se vide de l'extérieur vers l'intérieur, par les quatre côtés.</li>
+<li>Les coins du tapis ne font face à rien.</li>
+<li>Quand deux tireurs visent le même dernier bloc depuis des côtés opposés, c'est le plus avancé sur le tapis qui le prend.</li>
+<li>Un tireur qui tire son dernier coup quitte aussitôt le tapis et libère sa place.</li>
+</ul>
+</section>
+<section>
+<h2 id="bench">Le banc et les piles</h2>
+<p>Un tireur qui fait tout le tour jusqu'au coin d'embarquement avec des tirs restants descend du tapis et va sur le banc :</p>
+<ul>
+<li>Si un tireur de la même couleur est déjà sur le banc, les deux <strong>s'empilent</strong> : ils deviennent un seul tireur avec tous leurs tirs, sur une seule place. Une pile s'envoie comme n'importe quel tireur.</li>
+<li>Sinon, il prend la place libre la plus à gauche.</li>
+<li>S'il n'y a plus de place libre ni rien de sa couleur sur quoi s'empiler, le banc déborde et le niveau est perdu.</li>
+</ul>
+<p>Un son d'alerte retentit quand il ne reste qu'une seule place libre.</p>
+<p class="note">C'est le banc qu'il faut surveiller : envoyez un tireur quand sa couleur est accessible, ou quand il a de la place pour revenir.</p>
+</section>
+<section>
+<h2 id="hidden">Les tireurs cachés</h2>
+<p>À partir du niveau 7, certains tireurs des files sont cachés : gris, avec un point d'interrogation. Un tireur caché révèle sa couleur quand il arrive en tête de sa file, et la garde visible ensuite.</p>
+</section>
+<section>
+<h2 id="colours">Les couleurs et leurs symboles</h2>
+<p>Le jeu utilise dix couleurs. Chaque couleur a son propre symbole, pour pouvoir jouer sans distinguer les couleurs. Les symboles sont désactivés au départ ; activez <strong>SYMBOLES DE COULEUR</strong> dans les Réglages pour les afficher sur chaque bloc et sur chaque tireur dont la couleur est visible.</p>
+[[colours]]
+</section>
+<section>
+<h2 id="end">Gagner et perdre</h2>
+<ul>
+<li><strong>Vous gagnez</strong> dès que le dernier bloc est détruit, quels que soient les tireurs restants. La carte de victoire affiche les pièces gagnées, avec <strong>SUIVANT</strong> et <strong>ACCUEIL</strong>.</li>
+<li><strong>Vous perdez</strong> quand un tireur revient sur un banc plein sans rien de sa couleur sur quoi s'empiler (<strong>Banc plein</strong>).</li>
+<li>Un niveau est aussi perdu s'il reste des blocs et plus aucun tireur nulle part (<strong>Plus de tireurs</strong>). Cela ne peut pas arriver dans les niveaux du jeu : chaque couleur a exactement un tir par bloc.</li>
+<li>Chaque niveau peut se gagner sans bonus.</li>
+<li>Rien n'est laissé au hasard : les mêmes touchers aux mêmes moments donnent toujours le même résultat.</li>
+</ul>
+<p>Après une défaite Banc plein, vous pouvez continuer ou abandonner : voir <a href="boosters.html#continue">Continuer</a>. Ce qui coûte une vie : voir <a href="levels.html#lives">Les vies</a>.</p>
+</section>
+<section>
+<h2 id="pause">Pause et sortie</h2>
+<p>Le tapis s'arrête dès que la carte de départ, le panneau de pause ou tout autre panneau est ouvert, quand Grappin ou Fusion attend votre toucher, et quand le jeu est en arrière-plan.</p>
+<p>Le bouton pause en haut à gauche ouvre le panneau <strong>En pause</strong>, avec les interrupteurs de la musique et du son et trois boutons :</p>
+<ul>
+<li><strong>REPRENDRE</strong> continue la partie.</li>
+<li><strong>RECOMMENCER</strong> relance le niveau. Dès que vous avez touché quoi que ce soit pendant la tentative, recommencer revient à l'abandonner : cela coûte une vie et met fin à votre série de victoires, et le bouton affiche <strong>−1 VIE</strong>. Sur un plateau intact, c'est gratuit.</li>
+<li><strong>ACCUEIL</strong> garde la tentative exactement telle quelle, gratuitement. JOUER la reprend plus tard, en pause sous sa carte de départ.</li>
+</ul>
+<p>Quitter le jeu garde aussi la tentative, même si le jeu est fermé. Si une mise à jour modifie ce niveau, la tentative gardée est abandonnée sans coûter de vie.</p>
+</section>

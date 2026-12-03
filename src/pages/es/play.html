@@ -1,0 +1,71 @@
+<p class="lead">Cada nivel es una imagen de píxeles hecha de bloques de colores. Los tiradores recorren una cinta a su alrededor y disparan a los bloques de su color. Despeja toda la imagen para ganar.</p>
+<section>
+<h2 id="screen">La pantalla del nivel</h2>
+[[board]]
+<ol class="callouts">
+<li><strong>La imagen</strong>: una cuadrícula de bloques, cada uno de un color. Cada nivel tiene su propia imagen.</li>
+<li><strong>La esquina de carga</strong>: la esquina inferior izquierda de la cinta, donde sube cada tirador que envías.</li>
+<li><strong>La cinta</strong>: un circuito alrededor de la imagen. Recorre la parte de abajo de izquierda a derecha, sube por el lado derecho, cruza la parte de arriba y baja por el lado izquierdo.</li>
+<li><strong>El banco</strong>: plazas que guardan los tiradores que han vuelto con disparos.</li>
+<li><strong>Las filas</strong>: los tiradores que esperan a ser enviados. Solo se puede enviar el tirador delantero de cada fila.</li>
+</ol>
+<p>El tirador delantero de cada fila muestra su color y su número de disparos; los de detrás muestran su color, atenuado. En la parte superior de la pantalla están el botón de pausa, el número del nivel (con DIFÍCIL o SUPERDIFÍCIL debajo en esos niveles) y tus monedas y vidas. Debajo del banco está la barra de potenciadores.</p>
+</section>
+<section>
+<h2 id="sending">Enviar tiradores</h2>
+<p>Toca el tirador delantero de una fila, o un tirador del banco, para enviarlo. Va a la esquina de carga y sube a la cinta cuando el camino está libre: un tirador nuevo solo sube cuando ningún tirador de la cinta está cerca de la esquina, ni delante ni llegando por detrás. Los toques rápidos nunca se pierden; los tiradores esperan su turno y suben en el orden en que los tocaste.</p>
+<p>La cinta lleva un número limitado de tiradores a la vez, contando los que esperan en la esquina. Un toque que superaría ese número se rechaza: el tirador tiembla y suena un sonido de rechazo. Lo mismo pasa al tocar una fila vacía o una plaza vacía del banco.</p>
+</section>
+<section>
+<h2 id="shooting">Cómo disparan los tiradores</h2>
+<p>Mientras un tirador recorre un lado de la imagen, mira en línea recta hacia la fila o columna que tiene delante. Si el primer bloque que ve es de su color, hace un disparo y despeja ese bloque. Si el primer bloque es de otro color, ese bloque tapa todo lo que hay detrás desde ese lado.</p>
+<ul>
+<li>Un disparo por posición en la cinta, así que un tirador despeja como mucho un bloque de cada fila o columna al pasar.</li>
+<li>La imagen se va pelando de fuera hacia dentro, por los cuatro lados.</li>
+<li>Las esquinas de la cinta no apuntan a nada.</li>
+<li>Cuando dos tiradores apuntan al mismo último bloque desde extremos opuestos, se lo queda el que va más avanzado en la cinta.</li>
+<li>Un tirador que hace su último disparo sale de la cinta al instante y deja libre su sitio.</li>
+</ul>
+</section>
+<section>
+<h2 id="bench">El banco y las pilas</h2>
+<p>Un tirador que da toda la vuelta hasta la esquina de carga y aún tiene disparos baja de la cinta al banco:</p>
+<ul>
+<li>Si ya hay un tirador del mismo color en el banco, los dos se <strong>apilan</strong>: se convierten en un solo tirador con todos sus disparos, en una sola plaza. Una pila se envía como cualquier tirador.</li>
+<li>Si no, ocupa la primera plaza libre empezando por la izquierda.</li>
+<li>Si no queda ninguna plaza libre ni nada de su color con lo que apilarse, el banco se desborda y pierdes el nivel.</li>
+</ul>
+<p>Suena un aviso cuando solo queda una plaza libre.</p>
+<p class="note">Lo que hay que vigilar es el banco: envía un tirador cuando pueda alcanzar su color, o cuando haya sitio para que vuelva.</p>
+</section>
+<section>
+<h2 id="hidden">Tiradores ocultos</h2>
+<p>Desde el nivel 7, algunos tiradores de las filas están ocultos: son grises y llevan un signo de interrogación. Un tirador oculto muestra su color cuando llega a la cabeza de su fila, y desde entonces sigue a la vista.</p>
+</section>
+<section>
+<h2 id="colours">Los colores y sus símbolos</h2>
+<p>El juego usa diez colores. Cada color tiene su propio símbolo, así que puedes jugar sin distinguir los colores. Los símbolos están desactivados al principio; activa <strong>SÍMBOLOS DE COLOR</strong> en Ajustes para verlos en cada bloque y en cada tirador cuyo color esté a la vista.</p>
+[[colours]]
+</section>
+<section>
+<h2 id="end">Ganar y perder</h2>
+<ul>
+<li><strong>Ganas</strong> en el momento en que despejas el último bloque, queden los tiradores que queden. La tarjeta de victoria muestra las monedas que has ganado, con <strong>SIGUIENTE</strong> e <strong>INICIO</strong>.</li>
+<li><strong>Pierdes</strong> cuando un tirador vuelve a un banco lleno sin nada de su color con lo que apilarse (<strong>Banco lleno</strong>).</li>
+<li>También pierdes el nivel si quedan bloques y no queda ningún tirador en ningún sitio (<strong>Sin tiradores</strong>). En los niveles del juego esto no puede pasar: cada color tiene exactamente un disparo por bloque.</li>
+<li>Todos los niveles se pueden ganar sin potenciadores.</li>
+<li>Nada es aleatorio: los mismos toques en los mismos momentos dan siempre el mismo resultado.</li>
+</ul>
+<p>Si pierdes por Banco lleno, puedes continuar o abandonar: consulta <a href="boosters.html#continue">Continuar</a>. Qué cuesta una vida: consulta <a href="levels.html#lives">Vidas</a>.</p>
+</section>
+<section>
+<h2 id="pause">Pausar y salir</h2>
+<p>La cinta se detiene siempre que están abiertos la tarjeta de inicio, el panel de pausa o cualquier otro panel, mientras Gancho o Fusión esperan tu toque y mientras el juego está en segundo plano.</p>
+<p>El botón de pausa, arriba a la izquierda, abre el panel <strong>En pausa</strong>, con interruptores para la música y el sonido y tres botones:</p>
+<ul>
+<li><strong>REANUDAR</strong> sigue la partida.</li>
+<li><strong>REINICIAR</strong> empieza el nivel de nuevo. Si ya has tocado algo en el intento, reiniciar es abandonarlo: cuesta una vida y termina tu racha de victorias, y el botón dice <strong>−1 VIDA</strong>. Con el tablero sin tocar es gratis.</li>
+<li><strong>INICIO</strong> guarda el intento tal como está, gratis. JUGAR lo retoma más tarde, en pausa bajo su tarjeta de inicio.</li>
+</ul>
+<p>Salir del juego también guarda el intento, aunque el juego se cierre. Si una actualización cambia ese nivel, el intento guardado se descarta sin costar una vida.</p>
+</section>

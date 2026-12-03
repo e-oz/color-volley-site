@@ -1,0 +1,33 @@
+{
+ "name": "日本語",
+ "html_lang": "ja",
+ "folder": "ja",
+ "read_here": "このページを日本語で読む",
+ "site_name": "Color Volley ガイド",
+ "skip": "本文へスキップ",
+ "language": "言語",
+ "menu": "ガイドのページ",
+ "on_this_page": "このページの内容",
+ "previous": "前へ",
+ "next": "次へ",
+ "download": "App StoreでColor Volleyを入手",
+ "footer": "Color Volleyは無料でダウンロードでき、アプリ内課金は任意です。広告なし、トラッキングなし、データの収集なし。",
+ "contact": "お問い合わせ",
+ "thousands": ",",
+ "level_n": "レベル{n}",
+ "points": "ポイント",
+ "coins_n": "{n}コイン",
+ "booster_n": "{name} ×{n}",
+ "lives_minutes": "ライフ無制限 {m}分",
+ "pages": {
+  "index": {"nav": "ホーム", "title": "Color Volley ガイド", "description": "Color Volleyのしくみ：シューター、ベルト、ベンチ、ブースター、レベル、ライフ、コイン、ボレーパス、ショップ、設定。"},
+  "play": {"nav": "遊び方", "title": "遊び方", "description": "シューターをベルトに送り出してドット絵を消し、ベンチがあふれないようにしよう。"},
+  "boosters": {"nav": "ブースターとコンティニュー", "title": "ブースターとコンティニュー", "description": "追加マス、引き寄せ、合体、ベンチがいっぱいになった後のコンティニュー、お助けオファー、あきらめる。"},
+  "levels": {"nav": "レベルとライフ", "title": "レベルとライフ", "description": "レベルの道、ハードとスーパーハードのレベル、レベルの再プレイ、ライフ、連勝。"},
+  "pass": {"nav": "ボレーパス", "title": "ボレーパス", "description": "毎月のシーズン、パスのポイント、無料トラックとプレミアムトラック、各ステップの報酬。"},
+  "shop": {"nav": "コインとショップ", "title": "コイン、ショップ、セーブ", "description": "コイン、ショップの全商品、購入、iCloud から復元、セーブ、友だちの招待。"},
+  "help": {"nav": "設定とヘルプ", "title": "設定とヘルプ", "description": "設定、色の記号、サウンド、アクセシビリティ、対応デバイス、よくある質問、お問い合わせ。"},
+  "privacy": {"nav": "プライバシー", "title": "プライバシーポリシー", "description": "Color Volleyは個人データを一切収集しません。アカウント、広告、分析、トラッキングはありません。"},
+  "invite": {"nav": "招待", "title": "友だちから招待が届きました", "description": "友だちの招待をColor Volleyで開いてコインをもらおう。"}
+ }
+}

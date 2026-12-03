@@ -1,0 +1,33 @@
+{
+ "name": "한국어",
+ "html_lang": "ko",
+ "folder": "ko",
+ "read_here": "이 페이지를 한국어로 읽기",
+ "site_name": "Color Volley 가이드",
+ "skip": "본문으로 건너뛰기",
+ "language": "언어",
+ "menu": "가이드 페이지",
+ "on_this_page": "이 페이지의 내용",
+ "previous": "이전",
+ "next": "다음",
+ "download": "App Store에서 Color Volley 받기",
+ "footer": "Color Volley는 무료로 다운로드할 수 있으며, 인앱 구매는 선택 사항입니다. 광고 없음, 추적 없음, 데이터 수집 없음.",
+ "contact": "문의",
+ "thousands": ",",
+ "level_n": "레벨 {n}",
+ "points": "포인트",
+ "coins_n": "코인 {n}개",
+ "booster_n": "{name} {n}개",
+ "lives_minutes": "무제한 생명 {m}분",
+ "pages": {
+  "index": {"nav": "홈", "title": "Color Volley 가이드", "description": "Color Volley의 모든 것: 슈터, 벨트, 벤치, 부스터, 레벨, 생명, 코인, 발리 패스, 상점, 설정."},
+  "play": {"nav": "플레이 방법", "title": "플레이 방법", "description": "슈터를 벨트로 보내 픽셀 그림을 지우고, 벤치가 넘치지 않게 하세요."},
+  "boosters": {"nav": "부스터·계속하기", "title": "부스터와 계속하기", "description": "추가 칸, 당기기, 합치기, 벤치가 가득 찬 뒤의 계속하기, 구조 특가, 포기하기."},
+  "levels": {"nav": "레벨·생명", "title": "레벨과 생명", "description": "레벨 길, 하드와 슈퍼 하드 레벨, 다시 플레이하기, 생명, 연승."},
+  "pass": {"nav": "발리 패스", "title": "발리 패스", "description": "매달 열리는 시즌, 패스 포인트, 무료 트랙과 프리미엄 트랙, 단계별 보상."},
+  "shop": {"nav": "코인·상점", "title": "코인, 상점, 저장", "description": "코인, 상점의 모든 상품, 구매, iCloud에서 복원, 저장, 친구 초대."},
+  "help": {"nav": "설정·도움말", "title": "설정과 도움말", "description": "설정, 색상 기호, 소리, 손쉬운 사용, 기기, 자주 묻는 질문, 문의."},
+  "privacy": {"nav": "개인정보", "title": "개인정보 처리방침", "description": "Color Volley는 개인정보를 수집하지 않습니다. 계정, 광고, 분석, 추적이 없습니다."},
+  "invite": {"nav": "초대", "title": "친구가 초대했어요", "description": "Color Volley에서 친구의 초대를 열고 코인을 받으세요."}
+ }
+}

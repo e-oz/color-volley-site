@@ -1,0 +1,71 @@
+<p class="lead">Ogni livello è un'immagine di pixel fatta di blocchi colorati. I tiratori le girano intorno su un nastro e sparano ai blocchi del proprio colore. Ripulisci tutta l'immagine per vincere.</p>
+<section>
+<h2 id="screen">La schermata del livello</h2>
+[[board]]
+<ol class="callouts">
+<li><strong>L'immagine</strong>: una griglia di blocchi, ognuno di un solo colore. Ogni livello ha la sua immagine.</li>
+<li><strong>L'angolo di carico</strong>: l'angolo in basso a sinistra del nastro, dove sale ogni tiratore che mandi.</li>
+<li><strong>Il nastro</strong>: un anello intorno all'immagine. Scorre lungo il fondo da sinistra a destra, sale sul lato destro, percorre il lato superiore e scende lungo il lato sinistro.</li>
+<li><strong>La panchina</strong>: i posti che accolgono i tiratori tornati con colpi rimasti.</li>
+<li><strong>Le file</strong>: i tiratori in attesa di partire. Si può mandare solo il tiratore in testa a ogni fila.</li>
+</ol>
+<p>Il tiratore in testa a ogni fila mostra il suo colore e il numero dei suoi colpi; quelli dietro mostrano il loro colore, più scuro. In alto sullo schermo ci sono il tasto pausa, il numero del livello (con DIFFICILE o SUPER DIFFICILE sotto, su quei livelli) e le tue monete e vite. Sotto la panchina c'è la barra dei potenziamenti.</p>
+</section>
+<section>
+<h2 id="sending">Mandare i tiratori</h2>
+<p>Tocca il tiratore in testa a una fila, o un tiratore in panchina, per mandarlo. Va all'angolo di carico e sale sul nastro quando la via è libera: un nuovo tiratore sale solo se nessun tiratore sul nastro è vicino all'angolo, davanti a lui o in arrivo da dietro. I tocchi rapidi non vanno mai persi: i tiratori aspettano il loro turno e salgono nell'ordine in cui li hai toccati.</p>
+<p>Il nastro porta un numero limitato di tiratori alla volta, contando quelli in attesa all'angolo. Un tocco che supererebbe quel numero viene rifiutato: il tiratore trema e si sente un suono di rifiuto. Lo stesso vale per un tocco su una fila vuota o un posto vuoto della panchina.</p>
+</section>
+<section>
+<h2 id="shooting">Come sparano i tiratori</h2>
+<p>Mentre un tiratore percorre un lato dell'immagine, guarda dritto nella riga o nella colonna davanti a sé. Se il primo blocco che vede è del suo colore, spara un colpo e distrugge quel blocco. Se il primo blocco è di un altro colore, quel blocco nasconde tutto ciò che c'è dietro da quel lato.</p>
+<ul>
+<li>Un colpo per posizione sul nastro: un tiratore distrugge al massimo un blocco in ogni riga o colonna che supera.</li>
+<li>L'immagine si ripulisce dall'esterno verso l'interno, da tutti e quattro i lati.</li>
+<li>Gli angoli del nastro non sono rivolti verso niente.</li>
+<li>Quando due tiratori mirano allo stesso ultimo blocco da lati opposti, lo prende quello più avanti sul nastro.</li>
+<li>Un tiratore che spara il suo ultimo colpo lascia subito il nastro e libera il suo posto.</li>
+</ul>
+</section>
+<section>
+<h2 id="bench">La panchina e le pile</h2>
+<p>Un tiratore che fa tutto il giro fino all'angolo di carico con colpi rimasti scende dal nastro e va in panchina:</p>
+<ul>
+<li>Se in panchina c'è già un tiratore dello stesso colore, i due <strong>si impilano</strong>: diventano un solo tiratore con tutti i loro colpi, in un solo posto. Una pila si manda come qualsiasi tiratore.</li>
+<li>Altrimenti prende il posto libero più a sinistra.</li>
+<li>Se non c'è nessun posto libero e niente del suo colore su cui impilarsi, la panchina trabocca e il livello è perso.</li>
+</ul>
+<p>Quando resta un solo posto libero si sente un suono di avviso.</p>
+<p class="note">È la panchina che devi tenere d'occhio: manda un tiratore quando il suo colore si può raggiungere, o quando c'è posto per farlo tornare.</p>
+</section>
+<section>
+<h2 id="hidden">Tiratori nascosti</h2>
+<p>Dal livello 7, alcuni tiratori nelle file sono nascosti: grigi, con un punto interrogativo. Un tiratore nascosto mostra il suo colore quando arriva in testa alla sua fila, e da quel momento resta visibile.</p>
+</section>
+<section>
+<h2 id="colours">I colori e i loro simboli</h2>
+<p>Il gioco usa dieci colori. Ogni colore ha il suo simbolo, così puoi giocare anche senza distinguere i colori. All'inizio i simboli sono disattivati; attiva <strong>SIMBOLI DEI COLORI</strong> nelle Impostazioni per mostrarli su ogni blocco e su ogni tiratore di cui si vede il colore.</p>
+[[colours]]
+</section>
+<section>
+<h2 id="end">Vincere e perdere</h2>
+<ul>
+<li><strong>Vinci</strong> nel momento in cui distruggi l'ultimo blocco, qualunque tiratore sia rimasto. La schermata di vittoria mostra le monete guadagnate, con <strong>AVANTI</strong> e <strong>HOME</strong>.</li>
+<li><strong>Perdi</strong> quando un tiratore torna su una panchina piena senza niente del suo colore su cui impilarsi (<strong>Panchina piena</strong>).</li>
+<li>Un livello è perso anche se restano blocchi e non c'è più nessun tiratore da nessuna parte (<strong>Tiratori finiti</strong>). Nei livelli del gioco non può succedere: ogni colore ha esattamente un colpo per blocco.</li>
+<li>Ogni livello si può vincere senza potenziamenti.</li>
+<li>Niente è lasciato al caso: gli stessi tocchi negli stessi momenti danno sempre lo stesso risultato.</li>
+</ul>
+<p>Dopo una sconfitta per Panchina piena puoi continuare o arrenderti: vedi <a href="boosters.html#continue">Continuare</a>. Cosa costa una vita: vedi <a href="levels.html#lives">Vite</a>.</p>
+</section>
+<section>
+<h2 id="pause">Pausa e uscita</h2>
+<p>Il nastro si ferma quando è aperta la schermata iniziale del livello, il pannello di pausa o qualsiasi altro pannello, mentre Uncino o Fusione aspetta il tuo tocco e mentre il gioco è in background.</p>
+<p>Il tasto pausa in alto a sinistra apre il pannello <strong>In pausa</strong>, con gli interruttori di musica e suono e tre pulsanti:</p>
+<ul>
+<li><strong>RIPRENDI</strong> continua la partita.</li>
+<li><strong>RICOMINCIA</strong> fa ripartire il livello. Se nel tentativo hai già toccato qualcosa, ricominciare significa arrendersi: costa una vita e chiude la tua serie di vittorie, e il pulsante mostra <strong>−1 VITA</strong>. Su uno schema non ancora toccato è gratis.</li>
+<li><strong>HOME</strong> conserva il tentativo esattamente com'è, gratis. GIOCA lo riprende più tardi, in pausa sotto la sua schermata iniziale.</li>
+</ul>
+<p>Anche uscire dal gioco conserva il tentativo, pure se il gioco viene chiuso. Se un aggiornamento modifica quel livello, il tentativo conservato viene scartato senza costare una vita.</p>
+</section>

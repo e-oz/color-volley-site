@@ -1,0 +1,33 @@
+{
+ "name": "繁體中文",
+ "html_lang": "zh-Hant",
+ "folder": "zh-hant",
+ "read_here": "以繁體中文閱讀本頁",
+ "site_name": "Color Volley 指南",
+ "skip": "跳至主要內容",
+ "language": "語言",
+ "menu": "指南頁面",
+ "on_this_page": "本頁內容",
+ "previous": "上一頁",
+ "next": "下一頁",
+ "download": "在 App Store 下載 Color Volley",
+ "footer": "Color Volley 可免費下載，App 內購買項目皆為選購。無廣告、無追蹤、不蒐集任何資料。",
+ "contact": "聯絡我們",
+ "thousands": ",",
+ "level_n": "第 {n} 關",
+ "points": "點數",
+ "coins_n": "{n} 金幣",
+ "booster_n": "{name} × {n}",
+ "lives_minutes": "無限生命 {m} 分鐘",
+ "pages": {
+  "index": {"nav": "主頁", "title": "Color Volley 指南", "description": "Color Volley 的玩法：射手、輸送帶、長椅、道具、關卡、生命、金幣、Volley 通行證、商店和設定。"},
+  "play": {"nav": "玩法", "title": "玩法說明", "description": "把射手送上輸送帶，清空像素圖畫，別讓長椅滿出來。"},
+  "boosters": {"nav": "道具與繼續", "title": "道具與繼續", "description": "多一格、抓取和合併，長椅已滿後的繼續、救援優惠，以及放棄。"},
+  "levels": {"nav": "關卡與生命", "title": "關卡與生命", "description": "關卡路線、困難與超困難關卡、重玩關卡、生命和連勝。"},
+  "pass": {"nav": "Volley 通行證", "title": "Volley 通行證", "description": "每月賽季、通行證點數、免費與進階軌道，以及每個階段的獎勵。"},
+  "shop": {"nav": "金幣與商店", "title": "金幣、商店與存檔", "description": "金幣、商店裡的每項商品、購買、從 iCloud 回復、存檔和好友邀請。"},
+  "help": {"nav": "設定與說明", "title": "設定與說明", "description": "設定、顏色符號、聲音、輔助使用、裝置、常見問題和聯絡方式。"},
+  "privacy": {"nav": "隱私權", "title": "隱私權政策", "description": "Color Volley 不蒐集任何個人資料：沒有帳號、廣告、分析或追蹤。"},
+  "invite": {"nav": "邀請", "title": "好友邀請你來玩", "description": "在 Color Volley 中開啟好友的邀請，領取金幣。"}
+ }
+}

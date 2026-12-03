@@ -1,0 +1,71 @@
+<p class="lead">Cada fase é uma imagem de pixels feita de blocos coloridos. Os atiradores andam numa esteira em volta dela e atiram nos blocos da sua própria cor. Limpe a imagem inteira para vencer.</p>
+<section>
+<h2 id="screen">A tela da fase</h2>
+[[board]]
+<ol class="callouts">
+<li><strong>A imagem</strong>: uma grade de blocos, cada um de uma cor. Cada fase tem sua própria imagem.</li>
+<li><strong>O canto de embarque</strong>: o canto inferior esquerdo da esteira, onde entra todo atirador que você manda.</li>
+<li><strong>A esteira</strong>: um circuito em volta da imagem. Ela corre pela parte de baixo da esquerda para a direita, sobe pelo lado direito, segue pelo alto e desce pelo lado esquerdo.</li>
+<li><strong>O banco</strong>: vagas que guardam os atiradores que voltaram com tiros sobrando.</li>
+<li><strong>As filas</strong>: os atiradores esperando para ser enviados. Só o atirador da frente de cada fila pode ser enviado.</li>
+</ol>
+<p>O atirador da frente de cada fila mostra sua cor e seu número de tiros; os de trás mostram a cor, apagada. No alto da tela ficam o botão de pausa, o número da fase (com DIFÍCIL ou SUPERDIFÍCIL embaixo, nessas fases) e suas moedas e vidas. Embaixo do banco fica a barra de reforços.</p>
+</section>
+<section>
+<h2 id="sending">Mandar atiradores</h2>
+<p>Toque no atirador da frente de uma fila, ou num atirador do banco, para enviá-lo. Ele vai até o canto de embarque e entra na esteira quando o caminho está livre: um atirador novo só embarca quando nenhum atirador da esteira está perto do canto, seja à frente dele ou chegando por trás. Toques rápidos nunca se perdem; os atiradores esperam a vez e embarcam na ordem em que você tocou.</p>
+<p>A esteira leva um número limitado de atiradores de cada vez, contando os que esperam no canto. Um toque que passaria desse número é recusado: o atirador treme e toca um som de recusa. O mesmo acontece com um toque numa fila vazia ou numa vaga vazia do banco.</p>
+</section>
+<section>
+<h2 id="shooting">Como os atiradores atiram</h2>
+<p>Enquanto percorre um lado da imagem, o atirador olha direto para a linha ou coluna à sua frente. Se o primeiro bloco que ele vê é da sua cor, ele dá um tiro e limpa esse bloco. Se o primeiro bloco é de outra cor, esse bloco esconde tudo o que está atrás dele, visto desse lado.</p>
+<ul>
+<li>Um tiro por posição na esteira, então um atirador limpa no máximo um bloco em cada linha ou coluna ao passar.</li>
+<li>A imagem é descascada de fora para dentro, pelos quatro lados.</li>
+<li>Os cantos da esteira não miram em nada.</li>
+<li>Quando dois atiradores miram no mesmo último bloco de pontas opostas, fica com ele o que estiver mais adiante na esteira.</li>
+<li>Um atirador que dá seu último tiro sai da esteira na hora e libera seu lugar.</li>
+</ul>
+</section>
+<section>
+<h2 id="bench">O banco e as pilhas</h2>
+<p>Um atirador que dá a volta inteira até o canto de embarque com tiros sobrando sai da esteira e vai para o banco:</p>
+<ul>
+<li>Se já houver um atirador da mesma cor no banco, os dois <strong>empilham</strong>: viram um único atirador com todos os tiros, numa só vaga. Você envia uma pilha como qualquer atirador.</li>
+<li>Se não houver, ele ocupa a vaga livre mais à esquerda.</li>
+<li>Se não houver vaga livre nem nada da sua cor para empilhar, o banco transborda e você perde a fase.</li>
+</ul>
+<p>Um som de aviso toca quando resta só uma vaga livre.</p>
+<p class="note">O banco é o que você deve vigiar: envie um atirador quando a cor dele puder ser alcançada, ou quando houver espaço para ele voltar.</p>
+</section>
+<section>
+<h2 id="hidden">Atiradores escondidos</h2>
+<p>A partir da fase 7, alguns atiradores nas filas ficam escondidos: cinza, com um ponto de interrogação. Um atirador escondido mostra sua cor quando chega à frente da fila e continua à mostra daí em diante.</p>
+</section>
+<section>
+<h2 id="colours">As cores e seus símbolos</h2>
+<p>O jogo usa dez cores. Cada cor tem seu próprio símbolo, para você poder jogar sem distinguir as cores. Os símbolos começam desligados; ative <strong>SÍMBOLOS DE COR</strong> nas Configurações para mostrá-los em todos os blocos e em todo atirador cuja cor esteja à mostra.</p>
+[[colours]]
+</section>
+<section>
+<h2 id="end">Vencer e perder</h2>
+<ul>
+<li><strong>Você vence</strong> no instante em que o último bloco é limpo, não importa quantos atiradores sobrem. O cartão de vitória mostra as moedas que você ganhou, com <strong>PRÓXIMA</strong> e <strong>INÍCIO</strong>.</li>
+<li><strong>Você perde</strong> quando um atirador volta para um banco cheio sem nada da sua cor para empilhar (<strong>Banco cheio</strong>).</li>
+<li>Uma fase também é perdida se restarem blocos e não sobrar nenhum atirador em lugar nenhum (<strong>Sem atiradores</strong>). Isso não acontece nas fases do jogo: cada cor tem exatamente um tiro por bloco.</li>
+<li>Toda fase pode ser vencida sem reforços.</li>
+<li>Nada é aleatório: os mesmos toques nos mesmos momentos sempre dão o mesmo resultado.</li>
+</ul>
+<p>Depois de perder por Banco cheio, você pode continuar ou desistir: veja <a href="boosters.html#continue">A continuação</a>. O que custa uma vida: veja <a href="levels.html#lives">Vidas</a>.</p>
+</section>
+<section>
+<h2 id="pause">Pausar e sair</h2>
+<p>A esteira para sempre que o cartão inicial, o painel de pausa ou qualquer outro painel está aberto, enquanto o Gancho ou a Fusão esperam seu toque e enquanto o jogo está em segundo plano.</p>
+<p>O botão de pausa no canto superior esquerdo abre o painel <strong>Pausado</strong>, com chaves para música e som e três botões:</p>
+<ul>
+<li><strong>RETOMAR</strong> volta ao jogo.</li>
+<li><strong>REINICIAR</strong> começa a fase de novo. Depois que você tocou em qualquer coisa na tentativa, reiniciar é desistir dela: custa uma vida e encerra sua sequência de vitórias, e o botão diz <strong>−1 VIDA</strong>. Num tabuleiro intocado, é grátis.</li>
+<li><strong>INÍCIO</strong> guarda a tentativa exatamente como está, de graça. Depois, JOGAR a retoma, pausada sob o cartão inicial.</li>
+</ul>
+<p>Sair do jogo também guarda a tentativa, mesmo que o jogo seja fechado. Se uma atualização mudar essa fase, a tentativa guardada é descartada sem custar uma vida.</p>
+</section>

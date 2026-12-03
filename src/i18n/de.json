@@ -1,0 +1,33 @@
+{
+ "name": "Deutsch",
+ "html_lang": "de",
+ "folder": "de",
+ "read_here": "Diese Seite auf Deutsch lesen",
+ "site_name": "Color Volley – Anleitung",
+ "skip": "Zum Inhalt springen",
+ "language": "Sprache",
+ "menu": "Seiten der Anleitung",
+ "on_this_page": "Auf dieser Seite",
+ "previous": "Zurück",
+ "next": "Weiter",
+ "download": "Color Volley im App Store laden",
+ "footer": "Color Volley ist kostenlos, mit optionalen In-App-Käufen. Keine Werbung, kein Tracking, keine Daten erfasst.",
+ "contact": "Kontakt",
+ "thousands": ".",
+ "level_n": "Level {n}",
+ "points": "Punkte",
+ "coins_n": "{n} Münzen",
+ "booster_n": "{n} × {name}",
+ "lives_minutes": "{m} Min. unbegrenzte Leben",
+ "pages": {
+  "index": {"nav": "Start", "title": "Color Volley – Anleitung", "description": "So funktioniert Color Volley: Shooter, das Band, die Bank, Booster, Level, Leben, Münzen, der Volley-Pass, der Shop und die Einstellungen."},
+  "play": {"nav": "So wird gespielt", "title": "So wird gespielt", "description": "Schick Shooter aufs Band, räume das Pixelbild ab und lass die Bank nicht überlaufen."},
+  "boosters": {"nav": "Booster & Weiterspielen", "title": "Booster und Weiterspielen", "description": "Extraplatz, Greifer und Fusion, Weiterspielen nach einer vollen Bank, das Rettungsangebot und Aufgeben."},
+  "levels": {"nav": "Level & Leben", "title": "Level und Leben", "description": "Der Weg der Level, schwere und superschwere Level, Level noch einmal spielen, Leben und die Siegesserie."},
+  "pass": {"nav": "Volley-Pass", "title": "Der Volley-Pass", "description": "Monatliche Saisons, Pass-Punkte, die Gratis- und die Premium-Leiste und die Belohnung jeder Stufe."},
+  "shop": {"nav": "Münzen & Shop", "title": "Münzen, Shop und Speichern", "description": "Münzen, jedes Produkt im Shop, Käufe, Aus iCloud wiederherstellen, Speichern und Einladungen an Freunde."},
+  "help": {"nav": "Einstellungen & Hilfe", "title": "Einstellungen und Hilfe", "description": "Einstellungen, Farbsymbole, Sound, Bedienungshilfen, Geräte, häufige Fragen und Kontakt."},
+  "privacy": {"nav": "Datenschutz", "title": "Datenschutzerklärung", "description": "Color Volley erfasst keine personenbezogenen Daten: keine Konten, keine Werbung, keine Analyse, kein Tracking."},
+  "invite": {"nav": "Einladung", "title": "Ein Freund hat dich eingeladen", "description": "Öffne die Einladung deines Freundes in Color Volley und hol dir Münzen."}
+ }
+}

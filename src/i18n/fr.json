@@ -1,0 +1,33 @@
+{
+ "name": "Français",
+ "html_lang": "fr",
+ "folder": "fr",
+ "read_here": "Lire cette page en français",
+ "site_name": "Guide de Color Volley",
+ "skip": "Aller au contenu",
+ "language": "Langue",
+ "menu": "Pages du guide",
+ "on_this_page": "Sur cette page",
+ "previous": "Précédent",
+ "next": "Suivant",
+ "download": "Télécharger Color Volley sur l'App Store",
+ "footer": "Color Volley est gratuit, avec des achats intégrés facultatifs. Pas de pub, pas de pistage, aucune donnée collectée.",
+ "contact": "Contact",
+ "thousands": " ",
+ "level_n": "Niveau {n}",
+ "points": "Points",
+ "coins_n": "{n} pièces",
+ "booster_n": "{n} × {name}",
+ "lives_minutes": "{m} min de vies illimitées",
+ "pages": {
+  "index": {"nav": "Accueil", "title": "Guide de Color Volley", "description": "Comment fonctionne Color Volley : tireurs, tapis, banc, bonus, niveaux, vies, pièces, Pass Volley, boutique et réglages."},
+  "play": {"nav": "Comment jouer", "title": "Comment jouer", "description": "Envoyez des tireurs sur le tapis, videz l'image en pixels et évitez que le banc ne déborde."},
+  "boosters": {"nav": "Bonus et continuer", "title": "Les bonus et le bouton Continuer", "description": "Place extra, Grappin et Fusion, continuer après un banc plein, l'Offre de secours et abandonner."},
+  "levels": {"nav": "Niveaux et vies", "title": "Les niveaux et les vies", "description": "La route des niveaux, les niveaux difficiles et super difficiles, rejouer un niveau, les vies et la série de victoires."},
+  "pass": {"nav": "Pass Volley", "title": "Le Pass Volley", "description": "Les saisons mensuelles, les points du pass, les pistes gratuite et premium et la récompense de chaque palier."},
+  "shop": {"nav": "Pièces et boutique", "title": "Les pièces, la boutique et la sauvegarde", "description": "Les pièces, chaque produit de la boutique, les achats, Restaurer depuis iCloud, la sauvegarde et les invitations d'amis."},
+  "help": {"nav": "Réglages et aide", "title": "Réglages et aide", "description": "Réglages, symboles de couleur, son, accessibilité, appareils, questions fréquentes et contact."},
+  "privacy": {"nav": "Confidentialité", "title": "Politique de confidentialité", "description": "Color Volley ne collecte aucune donnée personnelle : ni compte, ni pub, ni statistiques, ni pistage."},
+  "invite": {"nav": "Invitation", "title": "Un ami vous a invité", "description": "Ouvrez l'invitation de votre ami dans Color Volley et recevez des pièces."}
+ }
+}
